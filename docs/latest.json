@@ -1,17 +1,17 @@
 {
-  "version": "0.13.0",
-  "date": "2026-11-04",
+  "version": "0.14.0",
+  "date": "2026-11-23",
   "url": "https://gearbear.impatientbeaststudios.com/#download",
   "notes": {
-    "en": "GearBear has a new web address: gearbear.impatientbeaststudios.com. Updates now come from there.",
-    "lv": "GearBear ir jauna tīmekļa adrese: gearbear.impatientbeaststudios.com. Atjauninājumi tagad nāk no turienes."
+    "en": "Delete an appointment, choose which bays the calendar shows, and each bay has its own lane in the week view.",
+    "lv": "Pierakstu var dzēst, kalendārā var izvēlēties, kuras remonta vietas rādīt, un nedēļas skatā katrai vietai ir sava josla."
   },
   "setup": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.13.0/GearBear-Setup.exe",
-    "sha256": "93fd3e3b4bafcd1227648c4c750d00f5320093be2b3602e719437d2bf459f42e"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.14.0/GearBear-Setup.exe",
+    "sha256": "9ac7ea92706e5ec7bf5aec8f17fb7dbe6755135962284e7059fdfa9a17a8cff8"
   },
   "exe": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.13.0/GearBear.exe",
-    "sha256": "4cca3716dcc02244c9d280d739dc3739636cebcb0b0c8748e6410b0b3639a38f"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.14.0/GearBear.exe",
+    "sha256": "83c4e488db0a1b182f261c4ad16d54ea2b0ef3d076a36c1083e70fb4eee0543e"
   }
 }
