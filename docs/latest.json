@@ -1,17 +1,17 @@
 {
-  "version": "0.14.0",
-  "date": "2026-11-23",
+  "version": "0.15.0",
+  "date": "2026-11-28",
   "url": "https://gearbear.impatientbeaststudios.com/#download",
   "notes": {
-    "en": "Delete an appointment, choose which bays the calendar shows, and each bay has its own lane in the week view.",
-    "lv": "Pierakstu var dzēst, kalendārā var izvēlēties, kuras remonta vietas rādīt, un nedēļas skatā katrai vietai ir sava josla."
+    "en": "Delete any vehicle with its history, Statistics leave out past services entered by hand, and past services can say whether the cost includes VAT.",
+    "lv": "Automašīnu var dzēst kopā ar tās vēsturi, statistikā vairs neskaita ar roku ievadītās agrākās apkopes, un agrākai apkopei var norādīt, vai izmaksas ir ar PVN."
   },
   "setup": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.14.0/GearBear-Setup.exe",
-    "sha256": "9ac7ea92706e5ec7bf5aec8f17fb7dbe6755135962284e7059fdfa9a17a8cff8"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.15.0/GearBear-Setup.exe",
+    "sha256": "8e903af17423115cccb12bba1f8da9fe5755de901f1b611147f2282b04957049"
   },
   "exe": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.14.0/GearBear.exe",
-    "sha256": "83c4e488db0a1b182f261c4ad16d54ea2b0ef3d076a36c1083e70fb4eee0543e"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.15.0/GearBear.exe",
+    "sha256": "3a3e6492fb5c180a599136fef62ab3b44fd219509dca006365570d6a7213f283"
   }
 }
