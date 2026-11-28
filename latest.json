@@ -1,17 +1,17 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "date": "2026-11-28",
   "url": "https://gearbear.impatientbeaststudios.com/#download",
   "notes": {
-    "en": "Delete any vehicle with its history, Statistics leave out past services entered by hand, and past services can say whether the cost includes VAT.",
-    "lv": "Automašīnu var dzēst kopā ar tās vēsturi, statistikā vairs neskaita ar roku ievadītās agrākās apkopes, un agrākai apkopei var norādīt, vai izmaksas ir ar PVN."
+    "en": "Storage: a Tyres and wheels tab, donor cars with a list of parts taken off, and a shorter new-part form that spots parts already in storage.",
+    "lv": "Noliktavā: cilne Riepas un diski, donorauto ar noņemto detaļu sarakstu un īsāka jaunas detaļas forma, kas pamana jau esošas detaļas."
   },
   "setup": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.15.0/GearBear-Setup.exe",
-    "sha256": "8e903af17423115cccb12bba1f8da9fe5755de901f1b611147f2282b04957049"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.16.0/GearBear-Setup.exe",
+    "sha256": "e9d0a58e997ec61bb147c4b35f16a2b10ea2fcf359d96671202defd5cf44acef"
   },
   "exe": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.15.0/GearBear.exe",
-    "sha256": "3a3e6492fb5c180a599136fef62ab3b44fd219509dca006365570d6a7213f283"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.16.0/GearBear.exe",
+    "sha256": "9076a3479e146d87591df3e21939b8e5e40ee1c5ccf07d830e565637a1e917ca"
   }
 }
