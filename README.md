@@ -13,7 +13,9 @@ This repository holds the website and the released installers (see [Releases](ht
   `src/privacy.html` hold both languages (`lang` spans and `<img lang>` pairs; Latvian title and
   descriptions in `data-lv`). The build writes `index.html`, `privacy.html` (English, `/`, `/privacy`),
   `lv/` (Latvian, `/lv/`, `/lv/privacy`) and `sitemap.xml`; never edit those by hand. One address per
-  language since 10.11.2026, for Google and the AdSense review. `src/` and `build.py` are left out of
+  language since 10.11.2026, for Google and the AdSense review. Articles (release news) are in
+  `src/articles/` with `article:published_time`/`article:author` metas (the build adds Google's
+  article data); the newest one is linked from the home page hero ("What's new") and the Updates box. `src/` and `build.py` are left out of
   the served site by `.assetsignore`. The script is shared by every IBS site
   (`~/Documents/impatientbeaststudios/README.md`)
 - `latest.json`: the newest version; installed copies read it to show the "new version" bar

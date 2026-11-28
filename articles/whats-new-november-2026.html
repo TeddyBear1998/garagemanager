@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new in GearBear: November 2026 · GearBear</title>
+<meta name="author" content="ImpatientBeastStudios">
+<meta name="description" content="GearBear 0.14 and 0.15: delete appointments and vehicles, choose which bays the calendar shows, a lane per bay in the week view, and Statistics that count only the work done in GearBear.">
+<link rel="canonical" href="https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026">
+<link rel="alternate" hreflang="en" href="https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026">
+<link rel="alternate" hreflang="lv" href="https://gearbear.impatientbeaststudios.com/lv/articles/whats-new-november-2026">
+<link rel="alternate" hreflang="x-default" href="https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026">
+<link rel="icon" type="image/png" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-192.png">
+<meta property="og:title" content="What's new in GearBear: November 2026">
+<meta property="og:description" content="Two updates, both asked for by garages using GearBear: deleting appointments and vehicles, a bay filter and bay lanes in the calendar, and honest Statistics.">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-28">
+<meta property="article:author" content="TeddyBear">
+<meta property="og:url" content="https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="lv_LV">
+<meta property="og:site_name" content="GearBear">
+<meta property="og:image" content="https://gearbear.impatientbeaststudios.com/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GearBear: free software for car garages, with the pixel-art bear logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gearbear.impatientbeaststudios.com/img/og-image.png">
+<script>
+  // Language: ?lang= from a link, then the saved choice, then (first visit) the browser.
+  (function () {
+    var here = document.documentElement.lang, p = location.pathname, saved = null
+    var q = new URLSearchParams(location.search).get('lang')
+    if (q !== 'en' && q !== 'lv') q = null
+    try { if (q) localStorage.setItem('lang', q); saved = localStorage.getItem('lang') } catch (e) {}
+    var want = q || saved || (here === 'en' && (navigator.language || '').toLowerCase().indexOf('lv') === 0 ? 'lv' : null)
+    if (want && want !== here) location.replace((want === 'lv' ? '/lv' + p : p.replace(/^\/lv(\/|$)/, '/')) + location.hash)
+  })()
+</script>
+<meta name="theme-color" content="#241e1a">
+<link rel="preload" href="/fonts/ibs-pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/workshop.css">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What's new in GearBear: November 2026",
+  "description": "GearBear 0.14 and 0.15: delete appointments and vehicles, choose which bays the calendar shows, a lane per bay in the week view, and Statistics that count only the work done in GearBear.",
+  "datePublished": "2026-11-28",
+  "dateModified": "2026-11-28",
+  "inLanguage": "en",
+  "url": "https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026",
+  "mainEntityOfPage": "https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026",
+  "image": "https://gearbear.impatientbeaststudios.com/img/og-image.png",
+  "author": {
+    "@type": "Person",
+    "name": "TeddyBear",
+    "url": "https://impatientbeaststudios.com/about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ImpatientBeastStudios",
+    "url": "https://impatientbeaststudios.com/"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="studio-bar"><div class="wrap"><a href="https://impatientbeaststudios.com"><span aria-hidden="true">&larr;</span> ImpatientBeastStudios</a></div></div>
+  <div class="wrap top-row">
+    <a class="brand" href="/" aria-label="GearBear"><img src="/img/icon-192.png" alt="" width="40" height="40"><span class="name"><span class="w-a">Gear</span><span class="w-b">Bear</span></span></a>
+    <nav class="links">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screenshots</a>
+      <a href="/#download">Download</a>
+      <a href="/#donate">Donate</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <nav class="lang" aria-label="Language / Valoda">
+      <a href="/articles/whats-new-november-2026" hreflang="en" data-lang="en" aria-current="true">EN</a>
+      <a href="/lv/articles/whats-new-november-2026" hreflang="lv" data-lang="lv">LV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>What's new in GearBear: November 2026</h1>
+      <p>Two updates in one week, and everything in them was asked for by garages using GearBear.</p>
+    </div>
+  </section>
+
+  <div class="wrap prose">
+    <p class="byline">TeddyBear <time class="stamp" datetime="2026-11-28">28.11.2026</time></p>
+    <p>GearBear 0.14 came out on 23.11.2026 and 0.15 on 28.11.2026. Both are made of things people told me got in the way at the front desk: a booking that couldn't be deleted, a calendar that got crowded with several bays, and a Statistics page that showed far more income than the garage had actually made. Here is what changed, newest first.</p>
+
+    <h2>How to get it</h2>
+    <p>If GearBear is already installed, a bar appears at the top of the app at its next start (or within 12 hours if it is left open). Click <b>Update now</b>: GearBear downloads the new version, checks it, installs it and starts again. Windows may ask for permission once. Your data stays as it is. New users get the latest version from the <a href="/#download">download section</a>.</p>
+
+    <h2>Version 0.15</h2>
+
+    <h3>Statistics count only the work done in GearBear</h3>
+    <p>On a car's service history you can type in jobs from before you started with GearBear, using <b>Add past service</b>. Statistics used to count those entries as income, so a garage that had entered its cars' old history saw far more money for the period than it had made. Now:</p>
+    <ul>
+      <li>the job and money tiles count only the job cards done in GearBear;</li>
+      <li>past services entered by hand are counted on their own, in a grey line under the tiles, for example “Past services entered by hand are not counted here (3 in this period, €1,200.00)”;</li>
+      <li>the period shows its dates, so <i>Last 12 months</i> reads 28.11.2025 – 28.11.2026 and can't be mistaken for this month;</li>
+      <li>the total says <b>Total incl. VAT</b> when you charge VAT.</li>
+    </ul>
+
+    <h3>Past services: does the cost include VAT?</h3>
+    <p>The past-service form now has a <b>Cost includes VAT</b> box (only shown when you charge VAT). It starts as your choice in Settings → General → Prices → <i>Prices include VAT</i>, and you can change it for each entry. Untick it and VAT goes on top: type 500 and the form shows “With 21% VAT: €605.00”, which is what goes into the history.</p>
+    <p>This also fixes a bug: editing such an entry used to add VAT again every time you saved it. Now the form opens with the cost as you typed it, and saving without changes keeps the total the same.</p>
+
+    <h3>Delete a vehicle, whatever it has</h3>
+    <p>A car with appointments or service history couldn't be deleted before. Now <b>Delete</b> on the vehicle page asks once, “Delete this vehicle with all its appointments and service history?”, and everything about that car goes with it. Parts on its unfinished job cards go back to storage; parts used on its finished jobs stay counted as used. The car's owner stays in your customers.</p>
+    <p class="notice">Deleted by mistake? GearBear makes a backup every day. Settings → General → Backups lists them, and <b>Restore</b> brings the data back as it was on that day.</p>
+
+    <h2>Version 0.14</h2>
+
+    <h3>Delete an appointment</h3>
+    <p>A booking made by mistake no longer has to stay as “Cancelled”. The appointment window has <b>Delete</b> next to Cancel. If a job card was already started, it is deleted with the booking and its parts go back to storage. Bookings that are <i>Done</i> or <i>Collected</i> can't be deleted, because they are the car's service history.</p>
+
+    <h3>Choose which bays the calendar shows</h3>
+    <p>With two or more bays, the calendar toolbar has a bays button (<b>All bays</b>, or for example <b>Bays: 2 of 4</b>). Tick the bays you want in the day and week views, or a whole building at once. GearBear remembers the choice. While bays are hidden, a line above the calendar says how many bookings you aren't seeing, with <b>Show all bays</b> next to it, and bookings without a bay always show.</p>
+
+    <h3>A lane for each bay in the week view</h3>
+    <p>The week view used to share each day's width between whatever was booked, so a booking jumped sideways or shrank to a sliver when another bay got busy. Now every day has a labelled lane for each bay, in the same order every day, with a line between buildings. An empty bay keeps its empty lane, so you can see free time at a glance. Drag a booking into another lane to move it to that bay.</p>
+
+    <h2>What's next</h2>
+    <p>There are more wishes on the list, and they will come in the next updates. GearBear stays free, with no account and no cloud: your garage's data stays on your own PC.</p>
+    <p>Something in GearBear slowing you down? Write to me on the <a href="https://impatientbeaststudios.com/contact">contact page</a>. Every version and its notes are listed on the <a href="https://github.com/TeddyBear1998/garagemanager/releases">releases page</a>.</p>
+    <p class="more-link"><a class="back" href="/">Back to GearBear</a></p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Free Windows app. Your garage's data stays on your own PC.</p>
+    <p>
+      <a href="https://github.com/TeddyBear1998/garagemanager/releases">All versions and release notes</a>
+      · <a href="/privacy">Privacy</a>
+      · <a href="https://impatientbeaststudios.com/about">About</a>
+      · <a href="https://impatientbeaststudios.com/contact">Contact</a>
+      · <a href="https://impatientbeaststudios.com/terms">Terms</a>
+      · <a href="https://impatientbeaststudios.com/cookies">Cookies</a>
+      · <a href="https://impatientbeaststudios.com">Part of ImpatientBeastStudios</a>
+      · <a href="https://ko-fi.com/teddybear1998">Support on Ko-fi</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Language switch: each page exists at /… (English) and /lv/… (Latvian); remember the choice.
+  document.querySelectorAll('.lang a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('lang', a.dataset.lang) } catch (e) {}
+    })
+  })
+</script>
+</body>
+</html>

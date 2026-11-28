@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-lv="Kas jauns GearBear: 2026. gada novembris · GearBear">What's new in GearBear: November 2026 · GearBear</title>
+<meta name="author" content="ImpatientBeastStudios">
+<meta name="description" content="GearBear 0.14 and 0.15: delete appointments and vehicles, choose which bays the calendar shows, a lane per bay in the week view, and Statistics that count only the work done in GearBear." data-lv="GearBear 0.14 un 0.15: pierakstu un automašīnu dzēšana, kalendārā var izvēlēties, kuras remonta vietas rādīt, nedēļas skatā katrai vietai sava josla, un statistika skaita tikai GearBear paveiktos darbus.">
+<link rel="canonical" href="https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026">
+<link rel="icon" type="image/png" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-192.png">
+<meta property="og:title" content="What's new in GearBear: November 2026" data-lv="Kas jauns GearBear: 2026. gada novembris">
+<meta property="og:description" content="Two updates, both asked for by garages using GearBear: deleting appointments and vehicles, a bay filter and bay lanes in the calendar, and honest Statistics." data-lv="Divi atjauninājumi, abus lūdza autoservisi, kas lieto GearBear: pierakstu un automašīnu dzēšana, remonta vietu filtrs un joslas kalendārā, un godīga statistika.">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-28">
+<meta property="article:author" content="TeddyBear">
+<meta property="og:url" content="https://gearbear.impatientbeaststudios.com/articles/whats-new-november-2026">
+<meta property="og:site_name" content="GearBear">
+<meta property="og:image" content="https://gearbear.impatientbeaststudios.com/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GearBear: free software for car garages, with the pixel-art bear logo" data-lv="GearBear: bezmaksas programmatūra autoservisiem ar pikseļu lācīša logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gearbear.impatientbeaststudios.com/img/og-image.png">
+<script>
+  // Pick the language before anything is drawn: ?lang=, then the last
+  // choice, then the browser's language.
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang'), saved = null
+    try { saved = localStorage.getItem('lang') } catch (e) {}
+    var lang = q || saved || ((navigator.language || '').toLowerCase().indexOf('lv') === 0 ? 'lv' : 'en')
+    document.documentElement.lang = lang === 'lv' ? 'lv' : 'en'
+  })()
+</script>
+<meta name="theme-color" content="#241e1a">
+<link rel="preload" href="/fonts/ibs-pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/workshop.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="studio-bar"><div class="wrap"><a href="https://impatientbeaststudios.com"><span aria-hidden="true">&larr;</span> ImpatientBeastStudios</a></div></div>
+  <div class="wrap top-row">
+    <a class="brand" href="/" aria-label="GearBear"><img src="/img/icon-192.png" alt="" width="40" height="40"><span class="name"><span class="w-a">Gear</span><span class="w-b">Bear</span></span></a>
+    <nav class="links">
+      <a href="/#features"><span lang="en">Features</span><span lang="lv">Iespējas</span></a>
+      <a href="/#screens"><span lang="en">Screenshots</span><span lang="lv">Ekrāni</span></a>
+      <a href="/#download"><span lang="en">Download</span><span lang="lv">Lejupielāde</span></a>
+      <a href="/#donate"><span lang="en">Donate</span><span lang="lv">Ziedot</span></a>
+      <a href="/#faq"><span lang="en">FAQ</span><span lang="lv">Jautājumi</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Valoda">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="lv">LV</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1><span lang="en">What's new in GearBear: November 2026</span><span lang="lv">Kas jauns GearBear: 2026. gada novembris</span></h1>
+      <p><span lang="en">Two updates in one week, and everything in them was asked for by garages using GearBear.</span><span lang="lv">Divi atjauninājumi vienā nedēļā, un visu tajos lūdza autoservisi, kas lieto GearBear.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap prose">
+    <p class="byline">TeddyBear <time class="stamp" datetime="2026-11-28">28.11.2026</time></p>
+    <p><span lang="en">GearBear 0.14 came out on 23.11.2026 and 0.15 on 28.11.2026. Both are made of things people told me got in the way at the front desk: a booking that couldn't be deleted, a calendar that got crowded with several bays, and a Statistics page that showed far more income than the garage had actually made. Here is what changed, newest first.</span><span lang="lv">GearBear 0.14 iznāca 23.11.2026, bet 0.15 — 28.11.2026. Abos ir lietas, kas, kā man pastāstīja, traucēja darbā reģistratūrā: pieraksts, ko nevarēja izdzēst, kalendārs, kas ar vairākām remonta vietām kļuva pārblīvēts, un statistika, kas rādīja daudz lielākus ienākumus, nekā serviss patiesībā bija nopelnījis. Lūk, kas mainījies, sākot ar jaunāko.</span></p>
+
+    <h2><span lang="en">How to get it</span><span lang="lv">Kā to iegūt</span></h2>
+    <p><span lang="en">If GearBear is already installed, a bar appears at the top of the app at its next start (or within 12 hours if it is left open). Click <b>Update now</b>: GearBear downloads the new version, checks it, installs it and starts again. Windows may ask for permission once. Your data stays as it is. New users get the latest version from the <a href="/#download">download section</a>.</span><span lang="lv">Ja GearBear jau ir uzstādīta, programmas augšā nākamajā palaišanas reizē (vai 12 stundu laikā, ja tā ir atvērta) parādīsies josla. Spiediet <b>Atjaunināt tagad</b>: GearBear lejupielādēs jauno versiju, pārbaudīs to, uzstādīs un atkal ieslēgsies. Windows var vienreiz lūgt atļauju. Jūsu dati paliek, kā bija. Jauni lietotāji jaunāko versiju var lejupielādēt <a href="/#download">lejupielādes sadaļā</a>.</span></p>
+
+    <h2><span lang="en">Version 0.15</span><span lang="lv">Versija 0.15</span></h2>
+
+    <h3><span lang="en">Statistics count only the work done in GearBear</span><span lang="lv">Statistika skaita tikai GearBear paveiktos darbus</span></h3>
+    <p><span lang="en">On a car's service history you can type in jobs from before you started with GearBear, using <b>Add past service</b>. Statistics used to count those entries as income, so a garage that had entered its cars' old history saw far more money for the period than it had made. Now:</span><span lang="lv">Automašīnas apkopju vēsturē ar pogu <b>Pievienot agrāku apkopi</b> var ierakstīt darbus no laika pirms GearBear. Statistika šos ierakstus skaitīja kā ienākumus, tāpēc serviss, kas bija ievadījis savu klientu automašīnu veco vēsturi, redzēja daudz vairāk naudas, nekā šajā periodā bija nopelnījis. Tagad:</span></p>
+    <ul>
+      <li><span lang="en">the job and money tiles count only the job cards done in GearBear;</span><span lang="lv">darbu un naudas rādītāji skaita tikai GearBear aizpildītās darba kartes;</span></li>
+      <li><span lang="en">past services entered by hand are counted on their own, in a grey line under the tiles, for example “Past services entered by hand are not counted here (3 in this period, €1,200.00)”;</span><span lang="lv">ar roku ievadītās agrākās apkopes tiek skaitītas atsevišķi, pelēkā rindā zem rādītājiem, piemēram, “Ar roku ievadītās agrākās apkopes šeit netiek skaitītas (3 šajā periodā, 1200,00 €)”;</span></li>
+      <li><span lang="en">the period shows its dates, so <i>Last 12 months</i> reads 28.11.2025 – 28.11.2026 and can't be mistaken for this month;</span><span lang="lv">periodam ir redzami datumi, tāpēc <i>Pēdējie 12 mēneši</i> rāda 28.11.2025 – 28.11.2026 un to nevar sajaukt ar šo mēnesi;</span></li>
+      <li><span lang="en">the total says <b>Total incl. VAT</b> when you charge VAT.</span><span lang="lv">kopsumma saucas <b>Kopā ar PVN</b>, ja jūs piemērojat PVN.</span></li>
+    </ul>
+
+    <h3><span lang="en">Past services: does the cost include VAT?</span><span lang="lv">Agrākas apkopes: vai izmaksas ir ar PVN?</span></h3>
+    <p><span lang="en">The past-service form now has a <b>Cost includes VAT</b> box (only shown when you charge VAT). It starts as your choice in Settings → General → Prices → <i>Prices include VAT</i>, and you can change it for each entry. Untick it and VAT goes on top: type 500 and the form shows “With 21% VAT: €605.00”, which is what goes into the history.</span><span lang="lv">Agrākas apkopes formā tagad ir rūtiņa <b>Izmaksas ar PVN</b> (redzama tikai tad, ja piemērojat PVN). Sākumā tā atbilst jūsu izvēlei sadaļā Iestatījumi → Vispārīgi → Cenas → <i>Cenas ar PVN</i>, un katram ierakstam to var mainīt. Ja rūtiņu noņemat, PVN tiek pieskaitīts: ierakstiet 500, un forma parāda “Ar 21% PVN: 605,00 €”, un tas arī nonāk vēsturē.</span></p>
+    <p><span lang="en">This also fixes a bug: editing such an entry used to add VAT again every time you saved it. Now the form opens with the cost as you typed it, and saving without changes keeps the total the same.</span><span lang="lv">Tas novērš arī kļūdu: labojot šādu ierakstu, PVN tika pieskaitīts no jauna katru reizi, kad to saglabājāt. Tagad forma atveras ar izmaksām tieši tā, kā tās ierakstījāt, un saglabājot bez izmaiņām kopsumma nemainās.</span></p>
+
+    <h3><span lang="en">Delete a vehicle, whatever it has</span><span lang="lv">Automašīnu var dzēst vienmēr</span></h3>
+    <p><span lang="en">A car with appointments or service history couldn't be deleted before. Now <b>Delete</b> on the vehicle page asks once, “Delete this vehicle with all its appointments and service history?”, and everything about that car goes with it. Parts on its unfinished job cards go back to storage; parts used on its finished jobs stay counted as used. The car's owner stays in your customers.</span><span lang="lv">Automašīnu ar pierakstiem vai apkopju vēsturi agrāk nevarēja izdzēst. Tagad poga <b>Dzēst</b> automašīnas lapā vienreiz pajautā: “Dzēst šo automašīnu kopā ar visiem pierakstiem un apkopju vēsturi?”, un viss par šo automašīnu tiek dzēsts līdz ar to. Detaļas no tās nepabeigtajām darba kartēm atgriežas noliktavā, bet detaļas, kas izlietotas pabeigtajos darbos, paliek uzskaitītas kā izlietotas. Automašīnas īpašnieks paliek klientu sarakstā.</span></p>
+    <p class="notice"><span lang="en">Deleted by mistake? GearBear makes a backup every day. Settings → General → Backups lists them, and <b>Restore</b> brings the data back as it was on that day.</span><span lang="lv">Izdzēsāt kļūdas pēc? GearBear katru dienu izveido rezerves kopiju. Tās redzamas sadaļā Iestatījumi → Vispārīgi → Rezerves kopijas, un <b>Atjaunot</b> atgriež datus tādus, kādi tie bija tajā dienā.</span></p>
+
+    <h2><span lang="en">Version 0.14</span><span lang="lv">Versija 0.14</span></h2>
+
+    <h3><span lang="en">Delete an appointment</span><span lang="lv">Pierakstu var dzēst</span></h3>
+    <p><span lang="en">A booking made by mistake no longer has to stay as “Cancelled”. The appointment window has <b>Delete</b> next to Cancel. If a job card was already started, it is deleted with the booking and its parts go back to storage. Bookings that are <i>Done</i> or <i>Collected</i> can't be deleted, because they are the car's service history.</span><span lang="lv">Kļūdas pēc izveidotam pierakstam vairs nav jāpaliek kā “Atcelts”. Pieraksta logā blakus pogai Atcelt ir <b>Dzēst</b>. Ja darba karte jau bija iesākta, tā tiek dzēsta kopā ar pierakstu, un tās detaļas atgriežas noliktavā. Pierakstus ar statusu <i>Gatavs</i> vai <i>Izsniegts</i> dzēst nevar, jo tie ir automašīnas apkopju vēsture.</span></p>
+
+    <h3><span lang="en">Choose which bays the calendar shows</span><span lang="lv">Izvēlieties, kuras remonta vietas rādīt kalendārā</span></h3>
+    <p><span lang="en">With two or more bays, the calendar toolbar has a bays button (<b>All bays</b>, or for example <b>Bays: 2 of 4</b>). Tick the bays you want in the day and week views, or a whole building at once. GearBear remembers the choice. While bays are hidden, a line above the calendar says how many bookings you aren't seeing, with <b>Show all bays</b> next to it, and bookings without a bay always show.</span><span lang="lv">Ja ir divas vai vairāk remonta vietas, kalendāra rīkjoslā ir vietu poga (<b>Visas vietas</b> vai, piemēram, <b>Vietas: 2 no 4</b>). Atzīmējiet vietas, kuras vēlaties redzēt dienas un nedēļas skatā, vai uzreiz visu ēku. GearBear šo izvēli atceras. Kamēr kāda vieta ir paslēpta, rinda virs kalendāra pasaka, cik pierakstu jūs neredzat, un blakus ir <b>Rādīt visas vietas</b>. Pieraksti bez remonta vietas tiek rādīti vienmēr.</span></p>
+
+    <h3><span lang="en">A lane for each bay in the week view</span><span lang="lv">Nedēļas skatā katrai vietai sava josla</span></h3>
+    <p><span lang="en">The week view used to share each day's width between whatever was booked, so a booking jumped sideways or shrank to a sliver when another bay got busy. Now every day has a labelled lane for each bay, in the same order every day, with a line between buildings. An empty bay keeps its empty lane, so you can see free time at a glance. Drag a booking into another lane to move it to that bay.</span><span lang="lv">Agrāk nedēļas skatā dienas platums tika dalīts starp visiem pierakstiem, tāpēc pieraksts pārlēca uz sāniem vai sašaurinājās līdz šaurai strīpai, kad citā vietā bija daudz darba. Tagad katrai dienai ir josla ar nosaukumu katrai remonta vietai, katru dienu tajā pašā secībā, un starp ēkām ir līnija. Tukšai vietai paliek tukša josla, tāpēc brīvo laiku var redzēt uzreiz. Pārvelciet pierakstu citā joslā, lai pārceltu to uz to vietu.</span></p>
+
+    <h2><span lang="en">What's next</span><span lang="lv">Kas tālāk</span></h2>
+    <p><span lang="en">There are more wishes on the list, and they will come in the next updates. GearBear stays free, with no account and no cloud: your garage's data stays on your own PC.</span><span lang="lv">Sarakstā ir vēl vēlmes, un tās nāks nākamajos atjauninājumos. GearBear paliek bez maksas, bez konta un bez mākoņa: jūsu servisa dati paliek jūsu datorā.</span></p>
+    <p><span lang="en">Something in GearBear slowing you down? Write to me on the <a href="https://impatientbeaststudios.com/contact">contact page</a>. Every version and its notes are listed on the <a href="https://github.com/TeddyBear1998/garagemanager/releases">releases page</a>.</span><span lang="lv">Kaut kas GearBear jūs bremzē? Rakstiet man, kontaktinformācija ir <a href="https://impatientbeaststudios.com/contact">kontaktu lapā</a>. Visas versijas un to izmaiņas ir <a href="https://github.com/TeddyBear1998/garagemanager/releases">versiju lapā</a>.</span></p>
+    <p class="more-link"><a class="back" href="/"><span lang="en">Back to GearBear</span><span lang="lv">Atpakaļ uz GearBear</span></a></p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><span lang="en">Free Windows app. Your garage's data stays on your own PC.</span><span lang="lv">Bezmaksas Windows programma. Jūsu servisa dati paliek jūsu datorā.</span></p>
+    <p>
+      <a href="https://github.com/TeddyBear1998/garagemanager/releases"><span lang="en">All versions and release notes</span><span lang="lv">Visas versijas un izmaiņas</span></a>
+      · <a href="/privacy"><span lang="en">Privacy</span><span lang="lv">Privātums</span></a>
+      · <a href="https://impatientbeaststudios.com/about"><span lang="en">About</span><span lang="lv">Par mani</span></a>
+      · <a href="https://impatientbeaststudios.com/contact"><span lang="en">Contact</span><span lang="lv">Kontakti</span></a>
+      · <a href="https://impatientbeaststudios.com/terms"><span lang="en">Terms</span><span lang="lv">Noteikumi</span></a>
+      · <a href="https://impatientbeaststudios.com/cookies"><span lang="en">Cookies</span><span lang="lv">Sīkdatnes</span></a>
+      · <a href="https://impatientbeaststudios.com"><span lang="en">Part of ImpatientBeastStudios</span><span lang="lv">Daļa no ImpatientBeastStudios</span></a>
+      · <a href="https://ko-fi.com/teddybear1998"><span lang="en">Support on Ko-fi</span><span lang="lv">Atbalstīt Ko-fi</span></a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Language switch: each page exists at /… (English) and /lv/… (Latvian); remember the choice.
+  document.querySelectorAll('.lang a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('lang', a.dataset.lang) } catch (e) {}
+    })
+  })
+</script>
+</body>
+</html>
