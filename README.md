@@ -18,7 +18,8 @@ This repository holds the website and the released installers (see [Releases](ht
   article data); the newest one is linked from the home page hero ("What's new") and the Updates box. `src/` and `build.py` are left out of
   the served site by `.assetsignore`. The script is shared by every IBS site
   (`~/Documents/impatientbeaststudios/README.md`)
-- `latest.json`: the newest version; installed copies read it to show the "new version" bar
+- `latest.json`: the newest version; installed copies read it to show the "new version" bar. The home page reads it too:
+  the "Version x.y.z" stamps in the hero and under the Download buttons (with the release date)
 - `docs/`: the old address, https://teddybear1998.github.io/garagemanager/ (GitHub Pages, folder `/docs`).
   A "we've moved" page plus a copy of `latest.json`, which must stay: copies of GearBear up to
   0.12.x read their update feed from there. The release script writes both copies.

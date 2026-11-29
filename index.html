@@ -77,7 +77,7 @@
         <button type="button" class="btn watch-link" data-watch="gearbear-tour"><img class="pixel" src="/img/ui/play.svg" width="32" height="32" alt="">Watch the 18-second video</button>
       </div>
       <p class="alt">
-        <span class="version-line" hidden>Version <b class="version"></b></span>
+        <span class="version-line stamp" hidden>Version <b class="version"></b></span>
         <a href="/articles/whats-new-november-2026">What's new</a>
         <a href="#download">Install help</a>
       </p>
@@ -183,6 +183,12 @@
           Portable exe, no install
         </a>
       </div>
+      <p class="dl-version version-line" hidden>
+        <span class="stamp">Version <b class="version"></b></span>
+        <span class="version-date-line" hidden>released <span class="version-date"></span></span>
+        <a href="/articles/whats-new-november-2026">What's new</a>
+        <a href="https://github.com/TeddyBear1998/garagemanager/releases">All versions</a>
+      </p>
       <div class="cols">
         <ol class="steps log">
           <li>
@@ -321,6 +327,11 @@
       if (!f || !f.version) return
       document.querySelectorAll('.version').forEach(function (el) { el.textContent = f.version })
       document.querySelectorAll('.version-line').forEach(function (el) { el.hidden = false })
+      // Release date as dd.mm.yyyy (latest.json has it as yyyy-mm-dd)
+      var d = /^(\d{4})-(\d{2})-(\d{2})$/.exec(f.date || '')
+      if (!d) return
+      document.querySelectorAll('.version-date').forEach(function (el) { el.textContent = d[3] + '.' + d[2] + '.' + d[1] })
+      document.querySelectorAll('.version-date-line').forEach(function (el) { el.hidden = false })
     })
     .catch(function () {})
 </script>

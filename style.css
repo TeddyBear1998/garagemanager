@@ -55,7 +55,7 @@ nav.links a:hover { color: #fff; border-bottom-color: #5e5246; }
 .hero .lead { margin-top: 20px; max-width: 40em; font-size: 1.15rem; }
 .section-head .strap { font-size: 1.2rem; font-weight: 700; color: var(--text); }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: 32px; }
-.hero .alt { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 12px; color: var(--text-muted); }
+.hero .alt { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 12px; color: var(--text-muted); }
 .facts { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 600; }
 .facts li { display: flex; align-items: center; gap: 8px; }
 .facts li::before {   /* the 16 × 16 pixel check, in the text colour */
@@ -88,6 +88,8 @@ figcaption b { color: var(--text); }
 /* ── Download and install: the steps are one sheet ruled like a logbook, numbered with the
    pixel marker discs (badges.svg, 11-grid × 2) ── */
 .dl-row { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 32px; }
+/* Latest version under the buttons, filled from latest.json like the hero's line */
+.dl-version { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: -16px 0 32px; color: var(--text-muted); }
 .cols { display: grid; gap: 40px; }
 @media (min-width: 900px) { .cols { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; } }
 .steps { list-style: none; margin: 0; padding: 0; }
