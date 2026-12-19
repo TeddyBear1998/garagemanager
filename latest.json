@@ -1,21 +1,21 @@
 {
-  "version": "0.17.0",
+  "version": "0.18.0",
   "date": "2026-12-19",
   "url": "https://gearbear.impatientbeaststudios.com/#download",
   "notes": {
-    "en": "GearBear now also runs on Linux (Ubuntu, Linux Mint, Debian). Nothing changes on Windows.",
-    "lv": "GearBear tagad darbojas arī Linux datoros (Ubuntu, Linux Mint, Debian). Windows datoros nekas nemainās."
+    "en": "Choose how dates, times and money look: Settings → General → Date, time and money. Date and time boxes now always match it.",
+    "lv": "Izvēlieties, kā izskatās datumi, laiki un nauda: Iestatījumi → Vispārīgi → Datums, laiks un nauda. Datuma un laika lauki tagad vienmēr tam atbilst."
   },
   "setup": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.17.0/GearBear-Setup.exe",
-    "sha256": "430abcca0446a32c6b243fb78e95181bb478970ee837dd5fb2ab571413efb755"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.0/GearBear-Setup.exe",
+    "sha256": "ac64320981f083f9c6487655f63179506b5441f410075f7f651bc640d9baf92d"
   },
   "exe": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.17.0/GearBear.exe",
-    "sha256": "5586eb45db7c2228fc64a2a96832266f8008cdd5f79ca81222ea1cbec8625d45"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.0/GearBear.exe",
+    "sha256": "644b4b42277bfb02e270b06d6a734058eecf260220c39051d790925938812169"
   },
   "deb": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.17.0/GearBear-linux-amd64.deb",
-    "sha256": "ee668467cc79df56b25cad4c3fd4356194b0b94c44c0707dd1313eb208194980"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.0/GearBear-linux-amd64.deb",
+    "sha256": "f4ed6b0b29298fde554e6fe00baaeac952ba42c9a5425f2c3775ad25e009c707"
   }
 }
