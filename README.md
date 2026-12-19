@@ -2,11 +2,11 @@
 
 By ImpatientBeastStudios. Formerly called GarageManager; this repository keeps the old name so existing links keep working.
 
-Free Windows app for car garages: appointments, vehicles, customers, job cards and service history. Works offline; the data stays on your PC.
+Free app for car garages on Windows and Linux: appointments, vehicles, customers, job cards and service history. Works offline; the data stays on your PC.
 
 **Website and download: https://gearbear.impatientbeaststudios.com**
 
-This repository holds the website and the released installers (see [Releases](https://github.com/TeddyBear1998/garagemanager/releases)). The app's source code is not public.
+This repository holds the website and the released files: the Windows installer and exe, and from 0.17.0 the Linux package `GearBear-linux-amd64.deb` (see [Releases](https://github.com/TeddyBear1998/garagemanager/releases)). The app's source code is not public.
 
 - `index.html`, `img/`: the website, served by Cloudflare (Worker `gearbear`, `wrangler.jsonc`) on every push
 - **Edit the website pages in `src/`, then run `python3 build.py`, then commit.** `src/index.html` and

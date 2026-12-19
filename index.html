@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GearBear: free garage management software for Windows</title>
+<title>GearBear: free garage management software for Windows and Linux</title>
 <meta name="author" content="ImpatientBeastStudios">
-<meta name="description" content="GearBear: free Windows app for car garages: appointments, vehicles, customers, job cards and service history. Works offline; your data stays on your PC.">
+<meta name="description" content="GearBear: free app for car garages on Windows and Linux: appointments, vehicles, customers, job cards and service history. Works offline; your data stays on your PC.">
 <link rel="canonical" href="https://gearbear.impatientbeaststudios.com/">
 <link rel="alternate" hreflang="en" href="https://gearbear.impatientbeaststudios.com/">
 <link rel="alternate" hreflang="lv" href="https://gearbear.impatientbeaststudios.com/lv/">
@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/icon-192.png">
 <meta property="og:title" content="GearBear">
-<meta property="og:description" content="Free Windows app for car garages: appointments, job cards and service history.">
+<meta property="og:description" content="Free app for car garages on Windows and Linux: appointments, job cards and service history.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gearbear.impatientbeaststudios.com/">
 <meta property="og:locale" content="en_GB">
@@ -69,7 +69,7 @@
         
       </h1>
       <p class="lead">
-        A free Windows app for car garages. Book work in the calendar, fill in job cards, print them for the customer, and find any car's history in a second. It works offline and keeps your data on your own PC.
+        A free app for car garages, for Windows and Linux. Book work in the calendar, fill in job cards, print them for the customer, and find any car's history in a second. It works offline and keeps your data on your own PC.
         
       </p>
       <div class="cta">
@@ -79,11 +79,12 @@
       <p class="alt">
         <span class="version-line stamp" hidden>Version <b class="version"></b></span>
         <a href="/articles/whats-new-november-2026">What's new</a>
+        <a href="https://github.com/TeddyBear1998/garagemanager/releases/latest/download/GearBear-linux-amd64.deb">Download for Linux</a>
         <a href="#download">Install help</a>
       </p>
       <ul class="facts">
         <li>Free</li>
-        <li>Windows 10 and 11</li>
+        <li>Windows 10 and 11, Linux</li>
         <li>Works offline</li>
         <li>English and Latvian</li>
       </ul>
@@ -145,7 +146,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 class="px">A look inside</h2>
-        <p>Light and dark, following your Windows setting. Screenshots show made-up sample data.</p>
+        <p>Light and dark, following your system setting. Screenshots show made-up sample data.</p>
       </div>
       <div class="gallery">
         <figure>
@@ -173,7 +174,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 class="px">Download and install</h2>
-        <p>For Windows 10 and 11 (64-bit). The installer takes about a minute.</p>
+        <p>For Windows 10 and 11 (64-bit), and for Linux. The installer takes about a minute.</p>
       </div>
       <div class="dl-row">
         <a class="btn primary" href="https://github.com/TeddyBear1998/garagemanager/releases/latest/download/GearBear-Setup.exe">
@@ -181,6 +182,9 @@
         </a>
         <a class="btn secondary" href="https://github.com/TeddyBear1998/garagemanager/releases/latest/download/GearBear.exe">
           Portable exe, no install
+        </a>
+        <a class="btn secondary" href="https://github.com/TeddyBear1998/garagemanager/releases/latest/download/GearBear-linux-amd64.deb">
+          Linux (.deb)
         </a>
       </div>
       <p class="dl-version version-line" hidden>
@@ -215,13 +219,17 @@
             <p>When a new version is out, a bar appears at the top of the app. Click <b>Update now</b>: GearBear installs it and starts again. All your data stays. <a href="/articles/whats-new-november-2026">What's new</a></p>
           </div>
           <div class="side">
+            <h3>On Linux</h3>
+            <p>For Ubuntu 22.04 or newer, Linux Mint 21 or newer and Debian 12 or newer (64-bit). Download the <b>.deb</b> with the Linux button, open it and click <b>Install</b>. GearBear is then in the menu under Office, and <b>Update now</b> works the same way.</p>
+          </div>
+          <div class="side">
             <h3>Already have customers in Excel?</h3>
             <p>Save the sheet as CSV and import it in <b>Settings → Import</b>. You choose which column is which.</p>
           </div>
           <div class="side">
             <h3>Requirements</h3>
             <ul>
-              <li>Windows 10 or 11, 64-bit</li>
+              <li>Windows 10 or 11, 64-bit, or Linux as above</li>
               <li>Any PC from the last ten years; uses well under 100 MB of memory</li>
               <li>Internet only for installing and for update checks</li>
             </ul>
@@ -262,7 +270,7 @@
       </details>
       <details>
         <summary>Where is my data, and does anything get sent anywhere?</summary>
-        <p>Everything is in one database file in <b>%APPDATA%\GearBear</b> on your PC, plus the backups. Settings → About shows the exact folder. The only internet use is a check for new versions: the app reads one small file from this website. No data about you, your garage or your customers is sent, and you can switch the check off in Settings.</p>
+        <p>Everything is in one database file in <b>%APPDATA%\GearBear</b> on your PC (on Linux <b>~/.config/GearBear</b>), plus the backups. Settings → About shows the exact folder. The only internet use is a check for new versions: the app reads one small file from this website. No data about you, your garage or your customers is sent, and you can switch the check off in Settings.</p>
       </details>
       <details>
         <summary>Can several PCs share the same data?</summary>
@@ -270,7 +278,7 @@
       </details>
       <details>
         <summary>Does it work on Mac or Linux?</summary>
-        <p>No, only on Windows 10 and 11.</p>
+        <p>On Linux, yes: Ubuntu 22.04 or newer, Linux Mint 21 or newer and Debian 12 or newer (64-bit), with the .deb above. Not on Mac yet.</p>
       </details>
       <details>
         <summary>What is the portable exe for?</summary>
@@ -278,7 +286,7 @@
       </details>
       <details>
         <summary>How do I uninstall it?</summary>
-        <p>Windows Settings → Apps → Installed apps → GearBear → Uninstall. Your database and backups are kept in case you change your mind. Delete the %APPDATA%\GearBear folder to remove them as well.</p>
+        <p>Windows Settings → Apps → Installed apps → GearBear → Uninstall. Your database and backups are kept in case you change your mind. Delete the %APPDATA%\GearBear folder to remove them as well. On Linux, remove GearBear in Software Manager or App Center (or <b>sudo apt remove gearbear</b>); the data stays in ~/.config/GearBear.</p>
       </details>
       </div>
     </div>
@@ -288,7 +296,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p>Free Windows app. Your garage's data stays on your own PC.</p>
+    <p>Free app for Windows and Linux. Your garage's data stays on your own PC.</p>
     <p>
       <a href="https://github.com/TeddyBear1998/garagemanager/releases">All versions and release notes</a>
       · <a href="/privacy">Privacy</a>
