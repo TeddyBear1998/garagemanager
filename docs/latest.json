@@ -1,21 +1,21 @@
 {
-  "version": "0.18.0",
+  "version": "0.18.1",
   "date": "2026-12-19",
   "url": "https://gearbear.impatientbeaststudios.com/#download",
   "notes": {
-    "en": "Choose how dates, times and money look: Settings → General → Date, time and money. Date and time boxes now always match it.",
-    "lv": "Izvēlieties, kā izskatās datumi, laiki un nauda: Iestatījumi → Vispārīgi → Datums, laiks un nauda. Datuma un laika lauki tagad vienmēr tam atbilst."
+    "en": "Small fixes: customer appointments fit their box, the Linux PDF hint says Print to File, a missing space in About.",
+    "lv": "Sīki labojumi: klienta pieraksti ietilpst savā lodziņā, Linux PDF padoms min Drukāt failā, atstarpe sadaļā Par programmu."
   },
   "setup": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.0/GearBear-Setup.exe",
-    "sha256": "ac64320981f083f9c6487655f63179506b5441f410075f7f651bc640d9baf92d"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.1/GearBear-Setup.exe",
+    "sha256": "c2a95daf21e436df6e26e2b754305bde95fdf53708525b0050301a3be91156be"
   },
   "exe": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.0/GearBear.exe",
-    "sha256": "644b4b42277bfb02e270b06d6a734058eecf260220c39051d790925938812169"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.1/GearBear.exe",
+    "sha256": "a363bc30a306c5de62cc7d6afb8ee85eeeacaaaad3938bc559185c543d892086"
   },
   "deb": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.0/GearBear-linux-amd64.deb",
-    "sha256": "f4ed6b0b29298fde554e6fe00baaeac952ba42c9a5425f2c3775ad25e009c707"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.18.1/GearBear-linux-amd64.deb",
+    "sha256": "909f87dbcea14f0efb77b4663a073367b86fada2fdcb56bf3e79aba39cec0709"
   }
 }
