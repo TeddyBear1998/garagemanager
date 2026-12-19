@@ -1,17 +1,21 @@
 {
-  "version": "0.16.0",
-  "date": "2026-11-28",
+  "version": "0.17.0",
+  "date": "2026-12-19",
   "url": "https://gearbear.impatientbeaststudios.com/#download",
   "notes": {
-    "en": "Storage: a Tyres and wheels tab, donor cars with a list of parts taken off, and a shorter new-part form that spots parts already in storage.",
-    "lv": "Noliktavā: cilne Riepas un diski, donorauto ar noņemto detaļu sarakstu un īsāka jaunas detaļas forma, kas pamana jau esošas detaļas."
+    "en": "GearBear now also runs on Linux (Ubuntu, Linux Mint, Debian). Nothing changes on Windows.",
+    "lv": "GearBear tagad darbojas arī Linux datoros (Ubuntu, Linux Mint, Debian). Windows datoros nekas nemainās."
   },
   "setup": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.16.0/GearBear-Setup.exe",
-    "sha256": "e9d0a58e997ec61bb147c4b35f16a2b10ea2fcf359d96671202defd5cf44acef"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.17.0/GearBear-Setup.exe",
+    "sha256": "430abcca0446a32c6b243fb78e95181bb478970ee837dd5fb2ab571413efb755"
   },
   "exe": {
-    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.16.0/GearBear.exe",
-    "sha256": "9076a3479e146d87591df3e21939b8e5e40ee1c5ccf07d830e565637a1e917ca"
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.17.0/GearBear.exe",
+    "sha256": "5586eb45db7c2228fc64a2a96832266f8008cdd5f79ca81222ea1cbec8625d45"
+  },
+  "deb": {
+    "url": "https://github.com/TeddyBear1998/garagemanager/releases/download/v0.17.0/GearBear-linux-amd64.deb",
+    "sha256": "ee668467cc79df56b25cad4c3fd4356194b0b94c44c0707dd1313eb208194980"
   }
 }
